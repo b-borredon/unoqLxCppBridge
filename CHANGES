@@ -1,0 +1,5 @@
+Bridge.hpp Linux C++ class for Arduino UNO Q RPC Bridge
+
+Version 1.0.0
+  - First version that allow calling MCU sketch provided functions from MPC
+    in a C++ application
